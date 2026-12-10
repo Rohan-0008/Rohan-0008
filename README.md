@@ -52,7 +52,7 @@ Turning raw datasets into clean data models, interactive dashboards, and actiona
 
 ---
 
-### 🏆 Certifications & Job Simulations
+### 🏆 Certifications
 
 - ☁️ **AWS Certified Cloud Practitioner** — [Verify on Credly](https://www.credly.com/badges/17d48a32-53ea-4ceb-9902-de3baa9098da/linked_in_profile)
 - 🤖 **AWS Certified AI Practitioner** — [Verify on Credly](https://www.credly.com/badges/982b2511-c8e3-46a4-89ff-9b85e9d46695/linked_in_profile)
