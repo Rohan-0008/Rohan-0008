@@ -61,10 +61,3 @@ Turning raw datasets into clean data models, interactive dashboards, and actiona
 - 💼 **Deloitte Australia — Data Analytics Job Simulation (Forage)** — [Certificate](https://drive.google.com/file/d/1O43NG71WVP0YhDaH_dTSY4u_wsjGjZVv/view?usp=sharing)
 
 ---
-
-### 📈 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rohan-0008&show_icons=true&theme=tokyonight&hide_border=true" alt="Rohan's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan-0008&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</div>
