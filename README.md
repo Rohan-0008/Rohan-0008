@@ -7,7 +7,7 @@ Turning raw datasets into clean data models, interactive dashboards, and actiona
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sambaru-rohan-384709292)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=rohansambaru.tech@gmail.com&su=Portfolio%20Inquiry%20-%20Data%20Analyst%20Role)
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Rohan-0008/Rohan_Portfolio)
+[![Portfolio](https://img.shields.io/badge/Live_Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://rohanportfolio-portfolio-main.vercel.app)
 
 </div>
 
