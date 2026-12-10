@@ -57,7 +57,10 @@ Turning raw datasets into clean data models, interactive dashboards, and actiona
 - ☁️ **AWS Certified Cloud Practitioner** — [Verify on Credly](https://www.credly.com/badges/17d48a32-53ea-4ceb-9902-de3baa9098da/linked_in_profile)
 - 🤖 **AWS Certified AI Practitioner** — [Verify on Credly](https://www.credly.com/badges/982b2511-c8e3-46a4-89ff-9b85e9d46695/linked_in_profile)
 - 📊 **Oracle Cloud Infrastructure 2025 Certified Data Science Professional** — [Verify Credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=DB4B9C48FF650652F3948FB370EDC84996A80F0F95417571514E900D3979A98D)
-- 💼 **Tata Group — GenAI Powered Data Analytics Job Simulation (Forage)** — [Certificate](https://drive.google.com/file/d/1BTsAcR9R6nMDcrjNpd-3e9X19RuIguI2/view?usp=sharing)
-- 💼 **Deloitte Australia — Data Analytics Job Simulation (Forage)** — [Certificate](https://drive.google.com/file/d/1O43NG71WVP0YhDaH_dTSY4u_wsjGjZVv/view?usp=sharing)
 
 ---
+
+### Job Simulations
+
+- 💼 **Tata Group — GenAI Powered Data Analytics Job Simulation (Forage)** — [Certificate](https://drive.google.com/file/d/1BTsAcR9R6nMDcrjNpd-3e9X19RuIguI2/view?usp=sharing)
+- 💼 **Deloitte Australia — Data Analytics Job Simulation (Forage)** — [Certificate](https://drive.google.com/file/d/1O43NG71WVP0YhDaH_dTSY4u_wsjGjZVv/view?usp=sharing)
